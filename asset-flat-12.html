@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>AMS POC — Flat 12</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <h1>Flat 12, Maple House</h1>
+        <p>Unit • <span class="mono">UPRN 100012345678</span></p>
+      </div>
+      <div class="meta">
+        <span class="pill"><span class="dot"></span> Asset detail</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html">🏠 Dashboard</a>
+      <a class="active" href="assets.html">🏘️ Assets</a>
+      <a href="components.html">🧩 Components</a>
+      <a href="schedule.html">🗓️ Schedule</a>
+      <a href="work-items.html">🛠️ Work Items</a>
+      <a href="contractor.html">🤝 Contractor</a>
+    </nav>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <h2>Overview</h2>
+        <p class="sub">Unit profile and key maintenance items.</p>
+        <div class="divider"></div>
+        <p><span class="chip"><strong>Tenure</strong></span> Affordable rent</p>
+        <p><span class="chip"><strong>Parent</strong></span> <a href="asset-maple-house.html">Maple House</a></p>
+        <p><span class="chip warn"><strong>Due soon</strong></span> Boiler service — 2026-02-28</p>
+
+        <div class="actions">
+          <a class="btn primary" href="component-boiler-comp-2001.html">Open boiler (COMP-2001)</a>
+          <a class="btn" href="work-work-9001.html">Open work (WORK-9001)</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Address (example)</h2>
+        <p class="sub">Replace with your formatting standards.</p>
+        <div class="divider"></div>
+        <p class="tiny">Flat 12, Maple House</p>
+        <p class="tiny">London</p>
+        <p class="tiny">SE1 2AB</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:12px;">
+      <h2>Components on this unit (sample)</h2>
+      <p class="sub">This list would usually be filterable in the real system.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Component</th>
+            <th>Next due</th>
+            <th>Status</th>
+            <th class="right">Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Boiler (Gas combi) <div class="mono">COMP-2001</div></td>
+            <td>2026-02-28</td>
+            <td><span class="chip warn">Due soon</span></td>
+            <td class="right">
+              <div class="row-actions">
+                <a class="btn primary" href="component-boiler-comp-2001.html">View</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td>Smoke alarms <div class="mono">COMP-2201</div></td>
+            <td>2026-09-02</td>
+            <td><span class="chip ok">On track</span></td>
+            <td class="right">
+              <div class="row-actions">
+                <a class="btn" href="components.html">View in list</a>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>AMS POC — Components</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <h1>Components</h1>
+        <p>Components installed on assets, with due dates and statuses.</p>
+      </div>
+      <div class="meta">
+        <span class="pill"><span class="dot"></span> Static prototype</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html">🏠 Dashboard</a>
+      <a href="assets.html">🏘️ Assets</a>
+      <a class="active" href="components.html">🧩 Components</a>
+      <a href="schedule.html">🗓️ Schedule</a>
+      <a href="work-items.html">🛠️ Work Items</a>
+      <a href="contractor.html">🤝 Contractor</a>
+    </nav>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <h2>Component list</h2>
+        <p class="sub">Example list. In a real system you’d filter by scheme/asset type/postcode/contractor.</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Component</th>
+              <th>Asset</th>
+              <th>Next due</th>
+              <th>Status</th>
+              <th class="right">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Boiler (Gas combi) <div class="mono">COMP-2001 • Interval 365d</div></td>
+              <td><a href="asset-flat-12.html">Flat 12</a></td>
+              <td>2026-02-28</td>
+              <td><span class="chip warn">Due soon</span></td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn primary" href="component-boiler-comp-2001.html">View</a>
+                  <a class="btn" href="work-items.html">Log work</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>Lift (Passenger) <div class="mono">COMP-2002 • Interval 180d</div></td>
+              <td><a href="asset-maple-house.html">Maple House</a></td>
+              <td>2026-01-10</td>
+              <td><span class="chip danger">Overdue</span></td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn" href="work-items.html">Log work</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>Fire doors (Core A) <div class="mono">COMP-2101 • Interval 365d</div></td>
+              <td><a href="asset-maple-house.html">Core A</a></td>
+              <td>2026-03-05</td>
+              <td><span class="chip warn">Due soon</span></td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn" href="work-items.html">Log work</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>Smoke alarms (Unit) <div class="mono">COMP-2201 • Interval 365d</div></td>
+              <td>Flat 13</td>
+              <td>2026-09-02</td>
+              <td><span class="chip ok">On track</span></td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn" href="work-items.html">Log work</a>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>Create component instance (layout only)</h2>
+        <p class="sub">Models “install component on asset”. No saving in this POC.</p>
+
+        <form class="form" action="#" method="post">
+          <div class="grid grid-2">
+            <div class="field">
+              <label for="c-asset">Asset</label>
+              <select id="c-asset">
+                <option>Flat 12 (UPRN 100012345678)</option>
+                <option>Flat 13 (UPRN 100012345679)</option>
+                <option>Core A (Communal)</option>
+                <option>Maple House (Block)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="c-type">Component type</label>
+              <select id="c-type">
+                <option>Boiler</option>
+                <option>Lift</option>
+                <option>Fire door</option>
+                <option>Smoke alarm</option>
+                <option>Roof</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-2">
+            <div class="field">
+              <label for="c-loc">Location</label>
+              <input id="c-loc" type="text" placeholder="e.g., Kitchen / Stairwell"/>
+            </div>
+            <div class="field">
+              <label for="c-qty">Quantity</label>
+              <input id="c-qty" type="number" value="1"/>
+            </div>
+          </div>
+
+          <div class="grid grid-2">
+            <div class="field">
+              <label for="c-install">Install date</label>
+              <input id="c-install" type="date"/>
+            </div>
+            <div class="field">
+              <label for="c-interval">Interval (days)</label>
+              <input id="c-interval" type="number" placeholder="e.g., 365"/>
+            </div>
+          </div>
+
+          <div class="grid grid-2">
+            <div class="field">
+              <label for="c-last">Last completed date</label>
+              <input id="c-last" type="date"/>
+            </div>
+            <div class="field">
+              <label for="c-next">Next due date</label>
+              <input id="c-next" type="date"/>
+            </div>
+          </div>
+
+          <div class="actions">
+            <a class="btn primary" href="components.html">Create component</a>
+            <a class="btn ghost" href="components.html">Reset</a>
+          </div>
+
+          <p class="tiny">In production, “next due” would be calculated from last completed + interval.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

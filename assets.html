@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>AMS POC — Assets</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <h1>Assets</h1>
+        <p>Register of estates, blocks, communal areas and units. Click into an asset to view details.</p>
+      </div>
+      <div class="meta">
+        <span class="pill"><span class="dot"></span> Static prototype</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html">🏠 Dashboard</a>
+      <a class="active" href="assets.html">🏘️ Assets</a>
+      <a href="components.html">🧩 Components</a>
+      <a href="schedule.html">🗓️ Schedule</a>
+      <a href="work-items.html">🛠️ Work Items</a>
+      <a href="contractor.html">🤝 Contractor</a>
+    </nav>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <h2>Asset list</h2>
+        <p class="sub">Example set. Replace with your own asset naming conventions.</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Asset</th>
+              <th>Type</th>
+              <th>Location</th>
+              <th class="right">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Maple Estate <div class="mono">ASSET-EST-001</div></td>
+              <td><span class="chip accent">Estate</span></td>
+              <td>SE1 2AB</td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn" href="asset-maple-house.html">View example block</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>Maple House <div class="mono">ASSET-BLK-014</div></td>
+              <td><span class="chip accent">Block</span></td>
+              <td>SE1 2AB</td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn primary" href="asset-maple-house.html">View</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>Core A (Stairwell + Landing) <div class="mono">ASSET-COM-101</div></td>
+              <td><span class="chip">Communal</span></td>
+              <td>Maple House</td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn" href="asset-maple-house.html">View in block</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>Flat 12, Maple House <div class="mono">UPRN 100012345678</div></td>
+              <td><span class="chip">Unit</span></td>
+              <td>SE1 2AB</td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn primary" href="asset-flat-12.html">View</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>Flat 13, Maple House <div class="mono">UPRN 100012345679</div></td>
+              <td><span class="chip">Unit</span></td>
+              <td>SE1 2AB</td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn" href="asset-flat-12.html">View (example)</a>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>Create asset (layout only)</h2>
+        <p class="sub">Form for stakeholder feedback. No saving in this POC.</p>
+
+        <form class="form" action="#" method="post">
+          <div class="field">
+            <label for="a-name">Asset name</label>
+            <input id="a-name" type="text" placeholder="e.g., Flat 12, Maple House"/>
+          </div>
+
+          <div class="field">
+            <label for="a-type">Asset type</label>
+            <select id="a-type">
+              <option>Unit</option>
+              <option>Block</option>
+              <option>Communal</option>
+              <option>Estate</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="grid grid-2">
+            <div class="field">
+              <label for="a-uprn">UPRN</label>
+              <input id="a-uprn" type="text" placeholder="optional"/>
+            </div>
+            <div class="field">
+              <label for="a-postcode">Postcode</label>
+              <input id="a-postcode" type="text" placeholder="optional"/>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="a-addr">Address line 1</label>
+            <input id="a-addr" type="text" placeholder="optional"/>
+          </div>
+
+          <div class="field">
+            <label for="a-parent">Parent asset (block/estate)</label>
+            <input id="a-parent" type="text" placeholder="e.g., Maple House (ASSET-BLK-014)"/>
+          </div>
+
+          <div class="actions">
+            <a class="btn primary" href="assets.html">Create asset</a>
+            <a class="btn ghost" href="assets.html">Reset</a>
+          </div>
+
+          <p class="tiny">Buttons just reload the page. Use this screen to validate required fields and wording.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

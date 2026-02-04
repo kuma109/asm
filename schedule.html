@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>AMS POC — Schedule</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <h1>Schedule</h1>
+        <p>Forward schedule of due and overdue maintenance items.</p>
+      </div>
+      <div class="meta">
+        <span class="pill"><span class="dot"></span> Static prototype</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html">🏠 Dashboard</a>
+      <a href="assets.html">🏘️ Assets</a>
+      <a href="components.html">🧩 Components</a>
+      <a class="active" href="schedule.html">🗓️ Schedule</a>
+      <a href="work-items.html">🛠️ Work Items</a>
+      <a href="contractor.html">🤝 Contractor</a>
+    </nav>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <h2>Forward schedule (sample)</h2>
+        <p class="sub">Validate columns, grouping, and priority indicators.</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Due</th>
+              <th>Asset</th>
+              <th>Component / Work</th>
+              <th>Priority</th>
+              <th class="right">Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2026-01-10</td>
+              <td><a href="asset-maple-house.html">Maple House</a></td>
+              <td>Lift inspection <div class="mono">WORK-9002</div></td>
+              <td><span class="chip danger">Overdue</span></td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn" href="work-work-9001.html">View (example)</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>2026-02-28</td>
+              <td><a href="asset-flat-12.html">Flat 12</a></td>
+              <td>Boiler service <div class="mono">WORK-9001</div></td>
+              <td><span class="chip warn">Due soon</span></td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn primary" href="work-work-9001.html">View</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>2026-03-05</td>
+              <td><a href="asset-maple-house.html">Core A</a></td>
+              <td>Fire door inspection <div class="mono">WORK-9003</div></td>
+              <td><span class="chip warn">Due soon</span></td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn" href="work-work-9001.html">View (example)</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>2026-09-02</td>
+              <td>Flat 13</td>
+              <td>Smoke alarm test <div class="mono">WORK-9004</div></td>
+              <td><span class="chip ok">On track</span></td>
+              <td class="right"><span class="tiny">—</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>Publish schedule (layout only)</h2>
+        <p class="sub">Mocks “share schedule with third parties”.</p>
+
+        <form class="form" action="#" method="post">
+          <div class="field">
+            <label for="s-range">Schedule range</label>
+            <select id="s-range">
+              <option>Next 30 days</option>
+              <option>Next 90 days</option>
+              <option>Next 12 months</option>
+              <option>Custom</option>
+            </select>
+          </div>
+
+          <div class="grid grid-2">
+            <div class="field">
+              <label for="s-from">From</label>
+              <input id="s-from" type="date"/>
+            </div>
+            <div class="field">
+              <label for="s-to">To</label>
+              <input id="s-to" type="date"/>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="s-contractor">Contractor / managing agent</label>
+            <select id="s-contractor">
+              <option>ABC Lifts Ltd</option>
+              <option>GreenSpark Electrical</option>
+              <option>HeatFlow Gas Services</option>
+              <option>Managing Agent — Maple House</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="s-format">Format</label>
+            <select id="s-format">
+              <option>CSV (email)</option>
+              <option>Excel (download)</option>
+              <option>Portal (restricted access)</option>
+              <option>API (system-to-system)</option>
+            </select>
+          </div>
+
+          <div class="actions">
+            <a class="btn primary" href="schedule.html">Publish</a>
+            <a class="btn" href="schedule.html">Preview</a>
+          </div>
+
+          <p class="tiny">In production, publish creates work packages and notifies recipients.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

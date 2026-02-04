@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>AMS POC — Work Items</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <h1>Work Items</h1>
+        <p>Cyclical, planned, and repair work linked to components.</p>
+      </div>
+      <div class="meta">
+        <span class="pill"><span class="dot"></span> Static prototype</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html">🏠 Dashboard</a>
+      <a href="assets.html">🏘️ Assets</a>
+      <a href="components.html">🧩 Components</a>
+      <a href="schedule.html">🗓️ Schedule</a>
+      <a class="active" href="work-items.html">🛠️ Work Items</a>
+      <a href="contractor.html">🤝 Contractor</a>
+    </nav>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <h2>Work list</h2>
+        <p class="sub">Example items. Click one to see detail and evidence placeholders.</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Work</th>
+              <th>Type</th>
+              <th>Status</th>
+              <th>Due</th>
+              <th class="right">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Annual boiler service — Flat 12 <div class="mono">WORK-9001 • COMP-2001</div></td>
+              <td><span class="chip">Cyclical</span></td>
+              <td><span class="chip warn">Assigned</span></td>
+              <td>2026-02-28</td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn primary" href="work-work-9001.html">View</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>Lift inspection — Maple House <div class="mono">WORK-9002 • COMP-2002</div></td>
+              <td><span class="chip">Cyclical</span></td>
+              <td><span class="chip danger">Overdue</span></td>
+              <td>2026-01-10</td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn" href="work-work-9001.html">View (example)</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>Fire door inspection — Core A <div class="mono">WORK-9003 • COMP-2101</div></td>
+              <td><span class="chip">Compliance</span></td>
+              <td><span class="chip warn">Published</span></td>
+              <td>2026-03-05</td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn" href="work-work-9001.html">View (example)</a>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>Create work item (layout only)</h2>
+        <p class="sub">Models “log work against a component”. No saving in this POC.</p>
+
+        <form class="form" action="#" method="post">
+          <div class="field">
+            <label for="w-title">Title</label>
+            <input id="w-title" type="text" placeholder="e.g., Annual boiler service — Flat 12"/>
+          </div>
+
+          <div class="grid grid-2">
+            <div class="field">
+              <label for="w-type">Work type</label>
+              <select id="w-type">
+                <option>Cyclical</option>
+                <option>Planned</option>
+                <option>Repair</option>
+                <option>Compliance</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="w-status">Status</label>
+              <select id="w-status">
+                <option>Draft</option>
+                <option>Published</option>
+                <option>Assigned</option>
+                <option>In Progress</option>
+                <option>Awaiting QA</option>
+                <option>Completed</option>
+                <option>No Access</option>
+                <option>Aborted</option>
+                <option>Closed</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-2">
+            <div class="field">
+              <label for="w-comp">Component reference</label>
+              <input id="w-comp" type="text" placeholder="e.g., COMP-2001"/>
+            </div>
+            <div class="field">
+              <label for="w-due">Due date</label>
+              <input id="w-due" type="date"/>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="w-assigned">Assigned to</label>
+            <input id="w-assigned" type="text" placeholder="e.g., HeatFlow Gas Services"/>
+          </div>
+
+          <div class="field">
+            <label for="w-notes">Notes</label>
+            <textarea id="w-notes" placeholder="Access notes, scope, compliance requirements, etc."></textarea>
+          </div>
+
+          <div class="actions">
+            <a class="btn primary" href="work-items.html">Create work item</a>
+            <a class="btn ghost" href="work-items.html">Reset</a>
+          </div>
+
+          <p class="tiny">In production, you’d attach photos/certificates and capture costs/time.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

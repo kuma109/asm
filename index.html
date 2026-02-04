@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>AMS POC — Dashboard</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <h1>Asset Management System — POC</h1>
+        <p>Static multi-page HTML/CSS prototype. Click through journeys without any backend.</p>
+      </div>
+      <div class="meta">
+        <span class="pill"><span class="dot"></span> HTML/CSS only</span>
+        <span class="pill">No persistence</span>
+        <span class="pill">UK housing context</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a class="active" href="index.html">🏠 Dashboard</a>
+      <a href="assets.html">🏘️ Assets</a>
+      <a href="components.html">🧩 Components</a>
+      <a href="schedule.html">🗓️ Schedule</a>
+      <a href="work-items.html">🛠️ Work Items</a>
+      <a href="contractor.html">🤝 Contractor</a>
+    </nav>
+
+    <div class="grid grid-3">
+      <div class="card">
+        <h2>Portfolio snapshot</h2>
+        <p class="sub">Example KPIs (static)</p>
+        <div class="divider"></div>
+        <p><span class="chip accent"><strong>Assets</strong></span> 1 Estate • 1 Block • 2 Units • 2 Communal</p>
+        <p><span class="chip accent"><strong>Components</strong></span> 8 active • 2 compliance-critical</p>
+        <p><span class="chip warn"><strong>Due in 30 days</strong></span> 3 items</p>
+        <p><span class="chip danger"><strong>Overdue</strong></span> 1 item</p>
+      </div>
+
+      <div class="card">
+        <h2>Upcoming priorities</h2>
+        <p class="sub">Example alerts</p>
+        <div class="divider"></div>
+        <p><span class="chip danger">🔥 Overdue</span> Lift inspection — <b>Maple House</b></p>
+        <p><span class="chip warn">⏳ Due soon</span> Boiler service — <b>Flat 12</b></p>
+        <p><span class="chip warn">⏳ Due soon</span> Fire door inspection — <b>Core A</b></p>
+      </div>
+
+      <div class="card">
+        <h2>Quick actions</h2>
+        <p class="sub">Jump to common pages.</p>
+        <div class="actions">
+          <a class="btn primary" href="assets.html">Go to Assets</a>
+          <a class="btn primary" href="components.html">Go to Components</a>
+          <a class="btn" href="work-items.html">Go to Work Items</a>
+          <a class="btn" href="schedule.html">Go to Schedule</a>
+        </div>
+        <div class="divider"></div>
+        <p class="tiny">Swap sample data with real addresses and component names for stakeholder testing.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

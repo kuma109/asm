@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>AMS POC — Maple House</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <h1>Maple House</h1>
+        <p>Block • <span class="mono">ASSET-BLK-014</span></p>
+      </div>
+      <div class="meta">
+        <span class="pill"><span class="dot"></span> Asset detail</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html">🏠 Dashboard</a>
+      <a class="active" href="assets.html">🏘️ Assets</a>
+      <a href="components.html">🧩 Components</a>
+      <a href="schedule.html">🗓️ Schedule</a>
+      <a href="work-items.html">🛠️ Work Items</a>
+      <a href="contractor.html">🤝 Contractor</a>
+    </nav>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <h2>Overview</h2>
+        <p class="sub">Use this page to validate what should appear on an asset “single view”.</p>
+
+        <div class="divider"></div>
+        <p><span class="chip accent"><strong>Type</strong></span> Block</p>
+        <p><span class="chip accent"><strong>Postcode</strong></span> SE1 2AB</p>
+        <p><span class="chip warn"><strong>Due soon</strong></span> Fire door inspection — 2026-03-05</p>
+        <p><span class="chip danger"><strong>Overdue</strong></span> Lift inspection — 2026-01-10</p>
+
+        <div class="actions">
+          <a class="btn primary" href="components.html">View all components</a>
+          <a class="btn" href="schedule.html">View schedule</a>
+          <a class="btn" href="work-items.html">View work items</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Hierarchy</h2>
+        <p class="sub">Example relationships.</p>
+        <div class="divider"></div>
+        <p><span class="chip"><strong>Parent</strong></span> Maple Estate (ASSET-EST-001)</p>
+        <p><span class="chip"><strong>Units</strong></span> Flat 12 • Flat 13</p>
+        <p><span class="chip"><strong>Communal</strong></span> Core A • Bin store</p>
+
+        <div class="actions">
+          <a class="btn primary" href="asset-flat-12.html">Open Flat 12</a>
+          <a class="btn" href="assets.html">Back to assets</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-2" style="margin-top:12px;">
+      <div class="card">
+        <h2>Key components (sample)</h2>
+        <p class="sub">A block view might show only communal/block components.</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Component</th>
+              <th>Next due</th>
+              <th>Status</th>
+              <th class="right">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Lift (Passenger) <div class="mono">COMP-2002</div></td>
+              <td>2026-01-10</td>
+              <td><span class="chip danger">Overdue</span></td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn primary" href="components.html">View in list</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>Fire doors (Core A) <div class="mono">COMP-2101</div></td>
+              <td>2026-03-05</td>
+              <td><span class="chip warn">Due soon</span></td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn" href="components.html">View in list</a>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>Notes (example)</h2>
+        <p class="sub">Where you might store access requirements, managing agent details, etc.</p>
+        <div class="divider"></div>
+        <p class="tiny">Managing agent: (example) Maple House Management Ltd</p>
+        <p class="tiny">Access: communal key required for plant rooms</p>
+        <p class="tiny">Risk: lift inspection overdue — escalate to compliance</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

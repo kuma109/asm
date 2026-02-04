@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>AMS POC — Contractor Portal</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <h1>Contractor Portal (Static)</h1>
+        <p>Restricted view: contractors only see assigned work packages (example).</p>
+      </div>
+      <div class="meta">
+        <span class="pill"><span class="dot"></span> Static prototype</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html">🏠 Dashboard</a>
+      <a href="assets.html">🏘️ Assets</a>
+      <a href="components.html">🧩 Components</a>
+      <a href="schedule.html">🗓️ Schedule</a>
+      <a href="work-items.html">🛠️ Work Items</a>
+      <a class="active" href="contractor.html">🤝 Contractor</a>
+    </nav>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <h2>Assigned work</h2>
+        <p class="sub">Example work items visible to this contractor.</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Work</th>
+              <th>Due</th>
+              <th>Status</th>
+              <th class="right">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Annual boiler service — Flat 12 <div class="mono">WORK-9001</div></td>
+              <td>2026-02-28</td>
+              <td><span class="chip warn">Assigned</span></td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn primary" href="work-work-9001.html">Open</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>Lift inspection — Maple House <div class="mono">WORK-9002</div></td>
+              <td>2026-01-10</td>
+              <td><span class="chip danger">Overdue</span></td>
+              <td class="right">
+                <div class="row-actions">
+                  <a class="btn" href="work-work-9001.html">Open (example)</a>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>Submit completion (layout only)</h2>
+        <p class="sub">UI mock for status updates and evidence upload.</p>
+
+        <form class="form" action="#" method="post">
+          <div class="field">
+            <label for="cp-work">Work item</label>
+            <select id="cp-work">
+              <option>WORK-9001 — Annual boiler service</option>
+              <option>WORK-9002 — Lift inspection</option>
+            </select>
+          </div>
+
+          <div class="grid grid-2">
+            <div class="field">
+              <label for="cp-status">New status</label>
+              <select id="cp-status">
+                <option>In Progress</option>
+                <option>Awaiting QA</option>
+                <option>Completed</option>
+                <option>No Access</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="cp-date">Completed date</label>
+              <input id="cp-date" type="date"/>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="cp-notes">Completion notes</label>
+            <textarea id="cp-notes" placeholder="Work undertaken, outcomes, defects found, follow-on recommendations…"></textarea>
+          </div>
+
+          <div class="field">
+            <label>Evidence upload (placeholder)</label>
+            <input type="text" placeholder="In real build: upload certificate/photo(s)" disabled/>
+          </div>
+
+          <div class="actions">
+            <a class="btn primary" href="contractor.html">Submit update</a>
+            <a class="btn ghost" href="contractor.html">Reset</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

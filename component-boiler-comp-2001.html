@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>AMS POC — COMP-2001 Boiler</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <h1>Boiler (Gas combi)</h1>
+        <p><span class="mono">COMP-2001</span> • Asset: <a href="asset-flat-12.html">Flat 12</a></p>
+      </div>
+      <div class="meta">
+        <span class="pill"><span class="dot"></span> Component detail</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html">🏠 Dashboard</a>
+      <a href="assets.html">🏘️ Assets</a>
+      <a class="active" href="components.html">🧩 Components</a>
+      <a href="schedule.html">🗓️ Schedule</a>
+      <a href="work-items.html">🛠️ Work Items</a>
+      <a href="contractor.html">🤝 Contractor</a>
+    </nav>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <h2>Status & dates</h2>
+        <p class="sub">Key dates and lifecycle. (Static values)</p>
+        <div class="divider"></div>
+
+        <p><span class="chip accent"><strong>Interval</strong></span> 365 days</p>
+        <p><span class="chip"><strong>Last completed</strong></span> 2025-02-28</p>
+        <p><span class="chip warn"><strong>Next due</strong></span> 2026-02-28</p>
+        <p><span class="chip accent"><strong>Compliance critical</strong></span> Yes</p>
+
+        <div class="actions">
+          <a class="btn primary" href="work-work-9001.html">Open linked work (WORK-9001)</a>
+          <a class="btn" href="work-items.html">Create new work</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Component metadata</h2>
+        <p class="sub">Placeholders for the kinds of fields you might keep.</p>
+        <div class="divider"></div>
+
+        <p class="tiny">Location: Kitchen</p>
+        <p class="tiny">Quantity: 1</p>
+        <p class="tiny">Manufacturer/model: (placeholder)</p>
+        <p class="tiny">Serial number: (placeholder)</p>
+        <p class="tiny">Warranty end: (placeholder)</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:12px;">
+      <h2>History (sample)</h2>
+      <p class="sub">This is where the “component story” lives: jobs, costs, evidence.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Work</th>
+            <th>Type</th>
+            <th>Status</th>
+            <th class="right">Link</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2026-01-30</td>
+            <td>Annual boiler service — Flat 12 <div class="mono">WORK-9001</div></td>
+            <td>Cyclical</td>
+            <td><span class="chip warn">Assigned</span></td>
+            <td class="right">
+              <div class="row-actions">
+                <a class="btn primary" href="work-work-9001.html">View</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td>2025-02-28</td>
+            <td>Annual boiler service — Flat 12</td>
+            <td>Cyclical</td>
+            <td><span class="chip ok">Completed</span></td>
+            <td class="right"><span class="tiny">—</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
